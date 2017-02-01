@@ -24,4 +24,7 @@ The ssh address is 192.168.7.2, user:ubuntu, password: temppwd
 I met some problems in this step. The light was in another pattern and never off. So I turned to my supervisor for help. Then we managed to install it on linux system by the following steps:      
 (http://elinux.org/BeagleBoardUbuntu#eMMC:_BeagleBone_Black)    
 using method 1: Download a Complete Pre-Configured Image:Demo image, flasher, raw microSD img        
-And then we install it successfully.
+And then we install it successfully.  
+
+There is a video showing how to install linux on beaglebone black on windows. You can follow the steps showed in the video. The address is: 
+https://www.youtube.com/watch?v=1V3lkhVfkwU
