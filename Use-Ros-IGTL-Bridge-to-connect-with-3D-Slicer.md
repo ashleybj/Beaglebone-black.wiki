@@ -1,4 +1,4 @@
-## Now we have Ros on our beaglebone, and our goal is to use Images to guide robot do some insertion, so one of the important steps is setting a bridge between Ros and 3D Slicer, which supports sending and receiving Transformations, Images, Strings, PolyData, Points and Pointclouds.
+### Now we have Ros on our beaglebone, and our goal is to use Images to guide robot do some insertion, so one of the important steps is setting a bridge between Ros and 3D Slicer, which supports sending and receiving Transformations, Images, Strings, PolyData, Points and Pointclouds.
 Here is how I set up this function.
 There is a package called ROS-IGTL-Bridge on github to communicate between Ros and 3D Slicer, So we can just download it.
 In Ros, we need to download packages in the direction: /catkin_ws/src and the build it to active it.
