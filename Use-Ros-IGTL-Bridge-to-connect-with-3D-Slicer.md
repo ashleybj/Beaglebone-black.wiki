@@ -35,11 +35,11 @@ The node can be run as server or client. If you executed the test procedure, the
 ### When I was in the catkin_make step, came out many errors. One of the reason is I didn't install Ros package: cv_bridge, and VTK, and after informed that I don't need these function in my project, my supervisor deleted all the related codes in the Ros-IGTL-Bridge packages, and then build them again. Then some new errors showed up, because I was install it on arm, but the code if for the Intel so there are some incompatible things. After my supervisor fixed these errors, I built it successfully.    
 
 ### Now we can connect it with 3DSlicer. Running your 3D Slicer, and go to OpenIGTLinkIF module.    
-1.Ros as a server:      
+### 1.Ros as a server:      
   In 3D Slicer, add a client, in the hostname place write:192.168.7.1, then active.      
   Also run `$ roslaunch ros_igtl_bridge test.launch `    in your terminal window, then it will ask you to choose from server and client. Choose 1.server, and input socket port:18944        
   Now in 3D Slicer, active your client. If the "status" change to 'on' then congratulations, 3D Slicer now is connecting with ROS, you can send data now.         
-2. Ros as a client      
+### 2. Ros as a client      
 In 3D Slicer, add a server then active.     
   Also run `$ roslaunch ros_igtl_bridge test.launch `    in your terminal window, then it will ask you to choose from server and client. Choose 2.client, input the hostname as: 192.168.7.1, and input socket port:18944     
    If the "status" change to 'on' then means 3D Slicer now is connecting with ROS as a client.      
