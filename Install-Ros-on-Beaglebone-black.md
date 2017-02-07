@@ -1,6 +1,6 @@
-# Now I have Ubuntu 16.04 on my beaglebone black, so next step is install Ros on beaglebone black.   
-# You can find the steps from wiki page of Ros: http://wiki.ros.org/indigo/Installation/UbuntuARM   
-# And also you can follow my steps here:   
+Now I have Ubuntu 16.04 on my beaglebone black, so next step is install Ros on beaglebone black.   
+You can find the steps from wiki page of Ros: http://wiki.ros.org/indigo/Installation/UbuntuARM   
+And also you can follow my steps here:   
 After connecting to the internet, do the following steps:    
 **1.Setup your sources.list**   
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'    
@@ -30,4 +30,4 @@ source ~/.bashrc
 **6.Getting rosinstall**    
 sudo apt-get install python-rosinstall    
     
-# Now we finish installing Ros on beaglebone, you can try to use it now.
+Now we finish installing Ros on beaglebone, you can try to use it now.
