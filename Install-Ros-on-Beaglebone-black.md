@@ -15,7 +15,7 @@ And choose one package to install from below.
    sudo apt-get install ros-kinetic-desktop    
 (3)ROS-Base: (Bare Bones) ROS package, build, and communication libraries. No GUI tools.     
    sudo apt-get install ros-kinetic-ros-base     
-(4)Individual Package: You can also install a specific ROS package (replace underscores with dashes of the package name):
+(4)Individual Package: You can also install a specific ROS package (replace underscores with dashes of the package name):   
    sudo apt-get install ros-kinetic-PACKAGE    
    e.g.     
    sudo apt-get install ros-kinetic-slam-gmapping    
